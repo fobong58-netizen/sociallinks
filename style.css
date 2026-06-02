@@ -1,0 +1,103 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(249, 247, 247);
+    padding: 50px;;
+}
+
+.cisco{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 350px;
+    height: 500px;
+    gap: 30px;
+    border-radius: 30px;
+    background-color: rgba(17, 49, 83, 0.95);
+    margin: auto;
+}
+
+img{
+    border-radius: 100px;
+    width: 90px;
+    height: 90px;
+    align-items: center;
+}
+
+main{
+    color: white;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main h1{
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-size: 30px;
+}
+
+main h4{
+    color: rgb(66, 235, 66);
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+}
+
+.details{
+    font-family: "Inter", sans-serif;
+    color: rgb(255, 255, 255, 0.169);
+}
+
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button{
+    width: 180px;
+    height: 30px;
+    background-color: rgb(105, 102, 102);
+    border-radius: 20px;
+    border: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+footer{
+    display: flex;
+
+}
+
+.cars{ font-family: "Inter", sans-serif;
+    color: rgb(255, 255, 255, 0.169);
+}
+
+.map{
+display: flex;
+align-items: end; 
+justify-content: end;
+flex-direction: row;   
+}
+
+.mood{
+    width: 140px;
+    height: 20px;
+    background-color:  rgb(70, 70, 70);
+    border-radius: 30px;
+    border: none;
+    color: blue;
+    font-weight: 900;
+}
